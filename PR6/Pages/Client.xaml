@@ -1,0 +1,21 @@
+<Page x:Class="PR6.Pages.Client"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Личный кабинет" Background="White"
+      Loaded="Page_Loaded" Unloaded="Page_Unloaded">
+    <Grid Margin="30">
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <Border Grid.Row="0" Background="#FFEAF5EC" Padding="18" CornerRadius="8">
+            <StackPanel>
+                <TextBlock x:Name="tbWelcome" FontSize="25" FontWeight="SemiBold" HorizontalAlignment="Center" TextAlignment="Center"/>
+                <TextBlock x:Name="tbUserInfo" FontSize="16" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+            </StackPanel>
+        </Border>
+        <StackPanel Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="Статус рабочего дня" FontSize="18" FontWeight="SemiBold" HorizontalAlignment="Center" Margin="0,0,0,15"/>
+            <TextBlock x:Name="tbClock" FontSize="24" HorizontalAlignment="Center"/>
+            <TextBlock x:Name="tbCountdown" FontSize="18" Margin="0,10,0,0" HorizontalAlignment="Center"/>
+        </StackPanel>
+        <Button Grid.Row="2" Content="Выйти" Width="130" Height="38" HorizontalAlignment="Center" Click="btnExit_Click"/>
+    </Grid>
+</Page>
